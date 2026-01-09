@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import 'antd/dist/reset.css';
+/* AntD v5+ bo'lsa */
+
+@layer tailwind-utilities {
+    @tailwind utilities;
+}
+
+:root {
+    --radius: 0.625rem;
+    --background: white;
+    --foreground: #111827;
+    --card: white;
+    --popover: white;
+    --primary: #232e40;
+    --secondary: #69757a;
+    --muted: #f3f4f6;
+    --accent: #f3f4f6;
+    --border: #e5e7eb;
+    --sidebar: #ffffff;
+    --sidebar-foreground: #111827;
+    --content-bg: #F8FAFC;
+    --menu-active-bg: #e2e8f0;
+    --menu-active-text: #0f172a;
+    --menu-hover-bg: #f1f5f9;
+}
+
+.dark {
+    --background: #2b3048;
+    --foreground: #f9fafb;
+    --card: #1e2036;
+    --popover: #2b3048;
+    --primary: #ffffff;
+    --secondary: #69757a;
+    --muted: #2a2f45;
+    --accent: #1e2036;
+    --border: rgba(255, 255, 255, 0.1);
+    --sidebar: #1e2036;
+    --sidebar-foreground: #f9fafb;
+    --content-bg: #1E2035;
+    --menu-active-bg: #2f335a;
+    --menu-active-text: #ffffff;
+    --menu-hover-bg: #25294a;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+}
