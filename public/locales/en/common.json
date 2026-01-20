@@ -1,0 +1,24 @@
+{
+  "dashboard": "Dashboard",
+
+  "education": "Education",
+  "courses": "Courses",
+  "lessons": "Lessons",
+  "groups": "Groups",
+
+  "assessment": "Assessment",
+  "exams": "Exams",
+  "tests": "Tests",
+
+  "users_management": "User Management",
+  "students": "Students",
+  "teachers": "Teachers",
+  "users": "Users",
+
+  "chat": "Chat",
+  "schedule": "Schedule",
+
+  "reports": "Reports",
+  "settings": "Settings",
+  "columns": "Columns"
+}

@@ -1,0 +1,24 @@
+{
+  "dashboard": "Boshqaruv paneli",
+
+  "education": "Ta'lim",
+  "courses": "Kurslar",
+  "lessons": "Darslar",
+  "groups": "Guruhlar",
+
+  "assessment": "Baholash",
+  "exams": "Imtihonlar",
+  "tests": "Testlar",
+
+  "users_management": "Foydalanuvchilar boshqaruvi",
+  "students": "Talabalar",
+  "teachers": "O‘qituvchilar",
+  "users": "Foydalanuvchilar",
+
+  "chat": "Chat",
+  "schedule": "Jadval",
+
+  "reports": "Hisobotlar",
+  "settings": "Sozlamalar",
+  "columns": "Ustunlar"
+}

@@ -1,0 +1,24 @@
+{
+  "dashboard": "Панель управления",
+
+  "education": "Обучение",
+  "courses": "Курсы",
+  "lessons": "Уроки",
+  "groups": "Группы",
+
+  "assessment": "Оценка",
+  "exams": "Экзамены",
+  "tests": "Тесты",
+
+  "users_management": "Управление пользователями",
+  "students": "Студенты",
+  "teachers": "Преподаватели",
+  "users": "Пользователи",
+
+  "chat": "Чат",
+  "schedule": "Расписание",
+
+  "reports": "Отчёты",
+  "settings": "Настройки",
+  "columns": "Колонки"
+}
